@@ -1,0 +1,52 @@
+--- a/ppocr/data/__init__.py
++++ b/ppocr/data/__init__.py
+@@ -115,19 +115,18 @@
+     else:
+         use_shared_memory = True
+ 
+-    if mode == "Train":
++    if "sampler" in config[mode]:
++        config_sampler = config[mode]["sampler"]
++        sampler_name = config_sampler.pop("name")
++        batch_sampler = eval(sampler_name)(dataset, **config_sampler)
++    elif mode == "Train":
+         # Distribute data to multiple cards
+-        if "sampler" in config[mode]:
+-            config_sampler = config[mode]["sampler"]
+-            sampler_name = config_sampler.pop("name")
+-            batch_sampler = eval(sampler_name)(dataset, **config_sampler)
+-        else:
+-            batch_sampler = DistributedBatchSampler(
+-                dataset=dataset,
+-                batch_size=batch_size,
+-                shuffle=shuffle,
+-                drop_last=drop_last,
+-            )
++        batch_sampler = DistributedBatchSampler(
++            dataset=dataset,
++            batch_size=batch_size,
++            shuffle=shuffle,
++            drop_last=drop_last,
++        )
+     else:
+         # Distribute data to single card
+         batch_sampler = BatchSampler(
+--- a/ppocr/modeling/backbones/rec_lcnetv4.py
++++ b/ppocr/modeling/backbones/rec_lcnetv4.py
+@@ -541,6 +541,7 @@
+         super().__init__()
+         self.det = det
+         self.is_repped = False
++        self.use_dynamic_train_pool = kwargs.get("use_dynamic_train_pool", False)
+ 
+         if det:
+             assert (
+@@ -634,7 +635,7 @@
+             x = self.blocks4(x)
+             x = self.blocks5(x)
+             x = self.blocks6(x)
+-            if self.training:
++            if self.training and not self.use_dynamic_train_pool:
+                 x = F.adaptive_avg_pool2d(x, [1, 40])
+             else:
+                 assert x.shape[2] >= 3, f"Feature height {x.shape[2]} < pool kernel 3."

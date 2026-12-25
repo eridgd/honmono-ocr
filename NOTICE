@@ -1,0 +1,16 @@
+honmono-ocr
+Copyright (c) 2026 Evan Davis
+
+The code in this repository is licensed under the Apache License 2.0 (see LICENSE).
+
+The honmono-ocr models are distributed separately, on Hugging Face, under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International license (CC BY-NC-SA 4.0). The Apache License does not cover them.
+
+The models are modified versions of PP-OCRv6_small_rec and PP-OCRv6_tiny_rec from PaddleOCR
+(https://github.com/PaddlePaddle/PaddleOCR), Copyright (c) 2016 PaddlePaddle Authors, Apache License 2.0.
+
+training/paddleocr.patch changes files from PaddleOCR, under the same Apache License 2.0.
+
+The honmono name and logo are not covered by these licenses.
+
+Data sources and their terms are listed in DATA.md.

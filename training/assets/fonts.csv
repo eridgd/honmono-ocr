@@ -1,0 +1,76 @@
+file,category,license_as_found,source,sha256
+AoyagiKouzanT.ttf,brush,"own terms: free, commercial use allowed",https://opentype.jp/aoyagikouzanfontt.htm,233d623f88c083631521c909950ce3046eb9f89d444a0a8be4c80ac50019fcbd
+BIZUDGothic-Bold.ttf,gothic,SIL OFL 1.1,https://github.com/googlefonts/morisawa-biz-ud-gothic,98a528b6b638463041968783cc0f63adaf4cdc26f5398afed68bab712d1113f3
+BIZUDGothic-Regular.ttf,gothic,SIL OFL 1.1,https://github.com/googlefonts/morisawa-biz-ud-gothic,709fcd41e3209fb765da750472f55ccdf925653e9fa7e1eb007cb65c8f749c75
+BIZUDMincho-Regular.ttf,mincho,SIL OFL 1.1,https://github.com/googlefonts/morisawa-biz-ud-mincho,468ee6d9b149ca144809e03841bf18740ecf014e055a00da6ecaf1aaf4165af2
+DelaGothicOne-Regular.ttf,gothic,SIL OFL 1.1,https://github.com/syakuzen/DelaGothic,4ff87a0965f1b0505e5a2c58424bc6ad3cff27e56a82f21c2fc9d6b0e3857ee2
+DotGothic16-Regular.ttf,gothic,SIL OFL 1.1,https://github.com/fontworks-fonts/DotGothic16/,3ad9af88726d42b40f7f365f0dcac785af73cf20ea6f1d5b44e57cc21150b8f1
+fonts-japanese-gothic.ttf,gothic,IPA Font License 1.0,same file as ipaexg.ttf,6726fb3c804e3fbc3ff5f45eddfd2fb1a858c2b1e03d3f1d8619bbca8d0a0ccd
+fonts-japanese-mincho.ttf,mincho,IPA Font License 1.0,same file as ipaexm.ttf,ff496d8f80a77039e1ff745912787d4ef21dc4c1840004ef477268399109d7a0
+HachiMaruPop-Regular.ttf,handwriting,SIL OFL 1.1,https://github.com/noriokanisawa/HachiMaruPop,78408910c8f1a2f174a279cbc1484b48b71780039eba3fe1be2bfcc5d4df3f98
+HanaMinA.ttf,mincho,not found,http://glyphwiki.org/,7ca87559414474848fc513a8d8eb42d5b0f8194c30c2abdfbfedff5398ec88d7
+HinaMincho-Regular.ttf,mincho,SIL OFL 1.1,https://github.com/satsuyako/Hina-Mincho,8395fafa0c2721b4b5c274031e1336fea0f703d908b175ee21f8ba2f1ad566a0
+ipaexg.ttf,gothic,IPA Font License 1.0,https://moji.or.jp/ipafont/,6726fb3c804e3fbc3ff5f45eddfd2fb1a858c2b1e03d3f1d8619bbca8d0a0ccd
+ipaexm.ttf,mincho,IPA Font License 1.0,https://moji.or.jp/ipafont/,ff496d8f80a77039e1ff745912787d4ef21dc4c1840004ef477268399109d7a0
+ipag.ttf,gothic,IPA Font License 1.0,https://moji.or.jp/ipafont/,503af4a8b84d1079b8e2e358dc7f7a7fb8cb7a1f212f35eaef6782dbfc75a55e
+ipagp.ttf,gothic,IPA Font License 1.0,https://moji.or.jp/ipafont/,a63f6153841e56ec9df1b31a54d98d3f41d8aaa1c3d8df30a33502296f5b8068
+ipam.ttf,mincho,IPA Font License 1.0,https://moji.or.jp/ipafont/,ab923870b9ea047179c14fa78eede8d3957b6bfed26577253b5f08f75c102a34
+ipamjm.ttf,mincho,IPA Font License 1.0,https://moji.or.jp/ipafont/,75268aa9ac2d92080048196af08adee37f1c286cf4b7777ed5ac3722a8737f5f
+ipamp.ttf,mincho,IPA Font License 1.0,https://moji.or.jp/ipafont/,75c2fd0b6f3f2b2c56a95b7ac2236034a04e0b83605ffb6d149b6dcbbcfb06fb
+KaiseiDecol-Regular.ttf,mincho,SIL OFL 1.1,https://github.com/Font-Kai/Kaisei,fb9202b97944fa00b5f145ad4701def5c306bcd0d26407917baef9e01b042056
+KaiseiHarunoUmi-Regular.ttf,mincho,SIL OFL 1.1,https://github.com/Font-Kai/Kaisei,176e2dac3ffb1659dd85c90666a3ee19d2bb4fce8a8a2315fe630625ac5ab6a7
+KaiseiOpti-Regular.ttf,mincho,SIL OFL 1.1,https://github.com/Font-Kai/Kaisei,990cfb1fb00f311c8975c2c5f4778b2fe5462fd5eabf0884828a323dad3f18c0
+KaiseiTokumin-Regular.ttf,mincho,SIL OFL 1.1,https://github.com/Font-Kai/Kaisei,3fbdbec539369aed11bb1fa0cdda1d19ea246e795107357383dfa561848a427d
+kiloji.ttf,handwriting,not found,,f75142c667d7a6ba69d18bd694a4efe68780e607b3c4382e5d30a042c96e9e41
+kiloji_p.ttf,handwriting,not found,,073770f515fe540f5401f60eda8a326350679c904f94fd26535df6b984ea5bc7
+KiwiMaru-Medium.ttf,other,SIL OFL 1.1,https://github.com/Kiwi-KawagotoKajiru/Kiwi-Maru,b2659f300a7d48c3f29eb273ffc5e1b26cc416ac8c37ff6bb2f3e43c2f4d235a
+KiwiMaru-Regular.ttf,other,SIL OFL 1.1,https://github.com/Kiwi-KawagotoKajiru/Kiwi-Maru,b0c3103b2639f690c1fcb44e060058383174bfd2eb72e6635bc9869b374dee87
+Konatu.ttf,other,MIT (from version 20121218),https://blog.masuseki.com/?p=233,9cfce9eba7312a037e1e0ad2adc429d84f4fb5f40ff8a34f19ea41fc6d39d63b
+KonatuTohaba.ttf,other,MIT (from version 20121218),https://blog.masuseki.com/?p=233,8c0d8779fdb9aef74b8f2f9e6b0cea283f16f9f360af2b3c38f3099f132c4e43
+Kosugi-Regular.ttf,gothic,Apache-2.0,https://github.com/googlefonts/kosugi,f5e81d6a6b865d9b88c54d2d3c16bcaa3b239dfcefaf2a62976ac9dc7574bab7
+migmix-1m-regular.ttf,gothic,IPA Font License 1.0,"name table: MigMix, M+ and IPA fonts",a15609b1d0204f1f76d7050759e7e8badd292ba3e097ba9caecb9f5e0d8cc3e1
+migmix-1p-regular.ttf,gothic,IPA Font License 1.0,"name table: MigMix, M+ and IPA fonts",4b78f81756fa5a5990e2ca3f69238917c7b2dac10c0e24c546c3cfa67fc2c4bd
+migmix-2m-regular.ttf,gothic,IPA Font License 1.0,"name table: MigMix, M+ and IPA fonts",82e5a75e04e557a7370938a372fb74331dc18a4a4216ee9363241af9c621159e
+migmix-2p-regular.ttf,gothic,IPA Font License 1.0,"name table: MigMix, M+ and IPA fonts",95365d54b6f5e823b005964bb733923e1ba275b5ef49ba4d54e93f4271bd3eb6
+mikachan-P.ttf,handwriting,not found,,124837c931a81f9357bffa2a969a9791502dbbec2cf81dc6d5cd8179ff40f214
+mikachan.ttf,handwriting,not found,,d466733b3ca08158f535a0ea1b9b5b5310005d30644a39ce4fad9cef97d5f0c8
+MPLUS1p-Regular.ttf,gothic,SIL OFL 1.1,http://mplus-fonts.osdn.jp,2f294ad496432b1608f070d310e3aa2adcf1de4af429f4901df97ec4bd361ed1
+MPLUSRounded1c-Regular.ttf,other,SIL OFL 1.1,http://jikasei.me/,b75708b53e45b06d17d470aeeca5b766e3d1b3999f03f13ec4eb863ca846c14c
+MTLc3m.ttf,gothic,Apache-2.0,,b9e87fd7e4e5112b7bcc8c3486c19a23379e4520b36b5c049ecfd40731556a51
+MTLmr3m.ttf,other,Apache-2.0,,91b9a5c85d29750dbffadbf9f8d243840597164a3d4493cce45bfe6cc1344903
+Murecho-Regular.ttf,display,SIL OFL 1.1,https://github.com/positype/Murecho-Project,3a273c2f11e0164f829bc15c0689e587fe34d1493ff167d5afff8fe71a29e667
+NotoSansCJK-Bold.ttc,gothic,SIL OFL 1.1,https://github.com/notofonts/noto-cjk,0c066cc1f22541fd9e138190de26dc480a4b8221bef5321e27e7b7802b26ee5e
+NotoSansCJK-Regular.ttc,gothic,SIL OFL 1.1,https://github.com/notofonts/noto-cjk,5dcd1c336cc9344cb77c03a0cd8982ca8a7dc97d620fd6c9c434e02dcb1ceeb3
+NotoSerifCJK-Bold.ttc,mincho,SIL OFL 1.1,https://github.com/notofonts/noto-cjk,34fa7b69f3be89e2897f92224e3dea01904009b0f01f479ed9ec8290dfc3a3d3
+NotoSerifCJK-Regular.ttc,mincho,SIL OFL 1.1,https://github.com/notofonts/noto-cjk,fca4e00f179520aca910b246b70d6c9d388e219048281e5e5221860b42c93dab
+OradanoGSRR.ttf,mincho,public domain (font file),http://www.asahi-net.or.jp/~sd5a-ucd/freefonts/Oradano-Mincho/,4a231ea72160844cb0c9d49b35371f682729017ec11b816bbdc97c605ac13c6b
+ReggaeOne-Regular.ttf,display,SIL OFL 1.1,https://github.com/fontworks-fonts/Reggae/,aebe62598732d76036f30ec11bb0ec5f68938e373a06d1b4ceb6b9cf1abf3db2
+RocknRollOne-Regular.ttf,gothic,SIL OFL 1.1,https://github.com/fontworks-fonts/RocknRoll,dc0f5ff975851827f63f2c6bfed128ffbca14b6399a10fb5e1711215c0108526
+sawarabi-gothic-medium.ttf,gothic,CC BY 3.0,http://sawarabi-fonts.sourceforge.jp,e55dc6a3660e8fe179594a2e51e791040ac6b306d78e33b471ac39b6aa2f0057
+SawarabiGothic-Regular.ttf,gothic,SIL OFL 1.1,http://sawarabi-fonts.sourceforge.jp,04f2f9111bb69cb8d3706c27b44879c2c0fac593a11edf5cfe8cec1efc92c789
+SawarabiMincho-Regular.ttf,mincho,SIL OFL 1.1,https://github.com/googlefonts/sawarabi-mincho,1f27e6b0c2543a311c31d2ba3e895e50028069bd24b5e0d20a5b6e0a0b03e9c4
+setofont.ttf,handwriting,not found,,af54468357473617a77515436f7dca8f9376690aa514f3a7dbfc36a3b3f8229e
+ShipporiMinchoB1-Bold.ttf,mincho,SIL OFL 1.1,https://github.com/fontdasu/ShipporiMincho,d20f3981afb8bceda5fdf8f0fb29ba51eb21518644612ccd8a183e5bd433e25a
+ShipporiMinchoB1-Regular.ttf,mincho,SIL OFL 1.1,https://github.com/fontdasu/ShipporiMincho,89403e4b2a9ca0db9f832b893cfbfd90506c7c674cd640ba8a0ee128c34de7a4
+Stick-Regular.ttf,display,SIL OFL 1.1,https://github.com/fontworks-fonts/Stick/,0e582d72b5125c7847d1c46b658333194f7a3f70bfa210d2f8cae1a596a17857
+TakaoGothic.ttf,gothic,IPA Font License 1.0,https://moji.or.jp/ipafont/,704893b11fcad56cfda04c5926284c64734d6a6518d05ac6d93e4a8a7f88b7a5
+TakaoMincho.ttf,mincho,IPA Font License 1.0,https://moji.or.jp/ipafont/,8bdd223467fe4ddc0d70ad76036453040e17d8d0117926366a38c100162f953c
+TakaoPGothic.ttf,gothic,IPA Font License 1.0,https://moji.or.jp/ipafont/,069db84bf9179d53c606c2d2a892e061b09765339eebafe7a0dd65c8df71948a
+TakaoPMincho.ttf,mincho,IPA Font License 1.0,https://moji.or.jp/ipafont/,8966dccf9f621e997586b2e06c8b440c47095a54f4bf8f23f3382ec644f3896b
+TrainOne-Regular.ttf,display,SIL OFL 1.1,https://github.com/fontworks-fonts/Train/,07d67ad14231a4a41f0ee501b14bd6f9c7a9beada5ee6af2924114863a034623
+ume-tgo5.ttf,gothic,"free, unlimited permission (font file)",,0bf901a96e9481c80e562d738d98ad66ee07eb4ac81007fca3e227ed8ad98a61
+ume-tmo3.ttf,mincho,"free, unlimited permission (font file)",,d64794f37d3e467f3144387fca45736d618cfacbf9ad5f9fc6dd7afecea446b2
+umeplus-gothic.ttf,gothic,"free, unlimited permission (font file)",,b1578fb18bdc617aef13d0b0511ceacefaf2320bd1a9a1c577c7d6297bb07c3f
+umeplus-p-gothic.ttf,gothic,"free, unlimited permission (font file)",,9a6a2d6a1133b5cc6e5e6178232303bc8586ab84e5b53e1d54b6b630104747cd
+VL-Gothic-Regular.ttf,gothic,M+ license and modified BSD,https://vlgothic.dicey.org/,9073b4b15b644db6ac223e6c97d35af7d743bb86ae2c9bb0263f3ce92f8e3450
+VL-PGothic-Regular.ttf,gothic,M+ license and modified BSD,https://vlgothic.dicey.org/,9c32cc9cff2d04ac95b0e8fce51ba439083e473581b71cae69aeaa8729e881b3
+YOzRAF.ttf,handwriting,SIL OFL 1.1 (author's site),http://yozvox.web.fc2.com/,ce3cc17799a4cb10f731b20e4e0d522eab304cfb02995fbf17292174f000d37b
+YOzRCF.ttf,handwriting,SIL OFL 1.1 (author's site),http://yozvox.web.fc2.com/,8b4187e548a5710ba860a2eeefe1e56f761d9b0e768f1e2cc35ff234ea87ab15
+YOzREF.ttf,handwriting,SIL OFL 1.1 (author's site),http://yozvox.web.fc2.com/,46d86005906ac13a87ed9fae49677d743458b9ddd7de1d7779a4d29b475b1891
+YOzRNF.ttf,handwriting,SIL OFL 1.1 (author's site),http://yozvox.web.fc2.com/,55d5ccd628058b27c9914ccc8b34aa4db204d5d161e6577bc4c447c9bfd0b56f
+YOzRSF.ttf,handwriting,SIL OFL 1.1 (author's site),http://yozvox.web.fc2.com/,c7705863fcd8a5bb5a213a96a98cd946a98064c5177d68034b79005cb7c1b2c7
+YuseiMagic-Regular.ttf,display,SIL OFL 1.1,https://github.com/tanukifont/YuseiMagic,82098615f39ed9da6a8ccc674b9006e49c70dd5b775a7a1697f6bedd22ce25a2
+ZenAntique-Regular.ttf,display,SIL OFL 1.1,https://github.com/googlefonts/zen-antique,8c5cf7a136837ee705d06bbc133ea18ac06b7dd284f38aace91f5de36725c315
+ZenMaruGothic-Bold.ttf,gothic,SIL OFL 1.1,https://github.com/googlefonts/zen-marugothic,fe24426b9c8b5523a0146a8235c8674eccf0493af354a53ec895c3596d9eb745
+ZenMaruGothic-Regular.ttf,gothic,SIL OFL 1.1,https://github.com/googlefonts/zen-marugothic,a0c0b53543e0993ae2225e629c833f3d51495ad31720694ff112ce4ce11111ef
+ZenOldMincho-Regular.ttf,mincho,SIL OFL 1.1,https://github.com/googlefonts/zen-oldmincho,4c051a78a21c4e8e9dccf1c754776d33f356b8cc6ef95d9b64761b9bae814b84

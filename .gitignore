@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+dist/
+*.egg-info/
+.ruff_cache/
+
+# Downloads, fonts, built lines and checkpoints from TRAINING.md
+/data/
+/PaddleOCR/
+/output/
+.venv-*/

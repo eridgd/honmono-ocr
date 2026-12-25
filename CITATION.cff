@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use honmono-ocr, please cite it.
+title: honmono-ocr
+abstract: Small, on-device Japanese OCR models for lines of printed text, vertical or horizontal
+type: software
+authors:
+  - family-names: Davis
+    given-names: Evan
+version: 1.0.0
+date-released: 2026-12-25
+license: Apache-2.0
+repository-code: https://github.com/eridgd/honmono-ocr

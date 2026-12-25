@@ -1,0 +1,23 @@
+# Python 3.12, for training and export. Install PaddlePaddle first:
+#   pip install paddlepaddle-gpu==3.3.1 -i https://www.paddlepaddle.org.cn/packages/stable/cu126/ \
+#       --extra-index-url https://pypi.org/simple
+albumentations==2.0.8
+albucore==0.0.24
+lmdb==2.2.1
+numpy==2.5.1
+onnx==1.17.0
+onnxconverter-common==1.16.0
+onnxruntime==1.27.0
+onnxsim==0.6.5
+opencv-contrib-python==5.0.0.93
+packaging
+paddle2onnx==2.1.0
+pillow==12.3.0
+pyclipper
+pyyaml
+rapidfuzz==3.14.5
+requests
+scikit-image==0.26.0
+setuptools==83.0.0
+shapely==2.1.2
+tqdm

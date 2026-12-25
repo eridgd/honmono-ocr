@@ -1,0 +1,12 @@
+# Python 3.12. For build_text.py, build_real.py, build_synthetic.py and build_edges.py.
+albumentations==2.0.8
+albucore==0.0.24
+datasets==4.8.5
+fonttools==4.62.1
+fugashi==1.5.2
+huggingface-hub==1.33.0
+numpy==2.4.4
+opencv-python-headless==4.13.0.92
+pillow==12.2.0
+pyarrow==27.0.0
+unidic-lite==1.0.8
