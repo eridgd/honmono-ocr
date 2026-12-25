@@ -1,5 +1,9 @@
 # <img src="assets/logo.png" width="40" align="top" alt=""> honmono-ocr
 
+[![PyPI](https://img.shields.io/pypi/v/honmono-ocr)](https://pypi.org/project/honmono-ocr/)
+[![モデル: CC BY-NC-SA 4.0](https://img.shields.io/badge/%E3%83%A2%E3%83%87%E3%83%AB-CC%20BY--NC--SA%204.0-a32020)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ja)
+[![デモ（Hugging Face）](https://img.shields.io/badge/%E3%83%87%E3%83%A2-Hugging%20Face-ffcc4d)](https://huggingface.co/spaces/eridgd/honmono-ocr-demo)
+
 [English](README.md) | 日本語
 
 honmono-ocrは、日本語の印刷文字を行単位で認識する軽量OCRモデルです。縦書き・横書きの両方に対応し、ローカル環境で動作します。[PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)のPP-OCRv6 smallおよびtinyをベースに、主に書籍向けにファインチューニングしています。

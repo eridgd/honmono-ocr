@@ -1,5 +1,9 @@
 # <img src="assets/logo.png" width="40" align="top" alt=""> honmono-ocr
 
+[![PyPI](https://img.shields.io/pypi/v/honmono-ocr)](https://pypi.org/project/honmono-ocr/)
+[![Models: CC BY-NC-SA 4.0](https://img.shields.io/badge/models-CC%20BY--NC--SA%204.0-a32020)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+[![Demo on Hugging Face](https://img.shields.io/badge/demo-Hugging%20Face-ffcc4d)](https://huggingface.co/spaces/eridgd/honmono-ocr-demo)
+
 English | [日本語](README.ja.md)
 
 Small Japanese OCR models that read lines of printed text, vertical or horizontal, on your own device. They are fine-tuned from
