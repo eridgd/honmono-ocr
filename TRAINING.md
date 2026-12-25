@@ -164,6 +164,16 @@ model, loss, optimizer, schedule, seed, batch size and augmentation settings, an
 
 The [README](README.md#results) has the released models' scores for comparison. They were measured with the FP32 files.
 
+### Scores from the script
+
+`eval/evaluate.py` gives slightly different figures from the README's table. It reads each line on its own, while the published
+run read them in padded groups and squeezed very long lines. For the released models, lines fully right:
+
+| | books, FP32 | books, FP16 | magazines, FP16 |
+|---|---:|---:|---:|
+| small | 87.31 % | 87.30 % | 25.04 % |
+| tiny | 82.12 % | 82.11 % | 22.64 % |
+
 ## License
 
 The code is under Apache-2.0. The released models are under

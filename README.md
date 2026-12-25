@@ -65,14 +65,8 @@ pip install ".[eval]"
 python eval/evaluate.py --size small --set books      # or --size tiny, --set kindai (the magazines)
 ```
 
-The script's figures differ slightly from the table. It reads each line on its own, while the published run read them in
-padded groups and squeezed very long lines. On books it gives 87.31 % (small) and 82.12 % (tiny) with the FP32 files. With the
-default FP16 files it gives:
-
-| | books | magazines |
-|---|---:|---:|
-| small | 87.30 % | 25.04 % |
-| tiny | 82.11 % | 22.64 % |
+The script reads each line on its own, so its figures can differ from the table by up to 0.2 points. Its exact scores are in
+[TRAINING.md](TRAINING.md#scores-from-the-script).
 
 ## Limits
 
