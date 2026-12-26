@@ -43,7 +43,7 @@ def score(row: dict) -> tuple[int, int, bool]:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--size", choices=SIZES, default="small")
-    parser.add_argument("--precision", choices=PRECISIONS, default="fp16")
+    parser.add_argument("--precision", choices=PRECISIONS, default="fp32")
     parser.add_argument("--set", choices=("books", "kindai"), default="books")
     parser.add_argument("--model", help="local .onnx file to use instead of the published one")
     parser.add_argument("--data", help="local .parquet file to use instead of the published one")

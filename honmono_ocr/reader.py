@@ -14,7 +14,7 @@ from PIL import Image, ImageOps
 from honmono_ocr.text import normalize
 
 SIZES = ("small", "tiny")
-PRECISIONS = ("fp16", "fp32", "int8")
+PRECISIONS = ("fp32", "int8", "fp16")
 REPO = "eridgd/honmono-ocr-{size}"
 FILE = "honmono-ocr-{size}-{precision}.onnx"
 DICTIONARY = Path(__file__).with_name("jp_dict.txt")
@@ -86,11 +86,12 @@ class LineReader:
     """Reads single lines of printed Japanese.
 
     size: "small" (more accurate) or "tiny" (smaller).
-    precision: "fp16" (recommended), "fp32", or "int8" (smallest file).
+    precision: "fp32" (most accurate), "int8" (smallest file, as fast as FP32; for phone and web apps), or "fp16" (not
+        recommended: as accurate as FP32 but slower).
     model: path to a local .onnx file. Without it, the file is downloaded from Hugging Face once and cached.
     """
 
-    def __init__(self, size: str = "small", precision: str = "fp16", *, model: str | PathLike | None = None,
+    def __init__(self, size: str = "small", precision: str = "fp32", *, model: str | PathLike | None = None,
                  threads: int = 0):
         if model is None:
             if size not in SIZES or precision not in PRECISIONS:

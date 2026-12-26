@@ -11,10 +11,10 @@ Small Japanese OCR models that read lines of printed text, vertical or horizonta
 
 **The models are free for non-commercial use** (CC BY-NC-SA 4.0). The code is Apache-2.0. See [License](#license).
 
-| model | file size (FP16) | test-set book lines fully right | download |
+| model | file size, FP32 / INT8 | test-set book lines fully right, FP32 / INT8 | download |
 |---|---:|---:|---|
-| **small** | 8.0 MB | 87.3 % | [honmono-ocr-small](https://huggingface.co/eridgd/honmono-ocr-small) |
-| **tiny** | 2.4 MB | 82.3 % | [honmono-ocr-tiny](https://huggingface.co/eridgd/honmono-ocr-tiny) |
+| **small** | 15.9 MB / 4.2 MB | 87.3 % / 87.2 % | [honmono-ocr-small](https://huggingface.co/eridgd/honmono-ocr-small) |
+| **tiny** | 4.8 MB / 1.3 MB | 82.3 % / 82.0 % | [honmono-ocr-tiny](https://huggingface.co/eridgd/honmono-ocr-tiny) |
 
 ## Use
 
@@ -36,6 +36,12 @@ print(reader.read("examples/vertical.png"))       # 高尾もおじやと打連�
 Pass `vertical=True` for short vertical lines, which can be as wide as they are tall.
 
 From the command line: `honmono-ocr examples/vertical.png --size tiny`
+
+Each model comes as three files: FP32, INT8 and FP16. The package uses **FP32**, the most accurate. **INT8** is the smallest
+and runs at the same speed. It is the one to use in phone and web apps, where download size matters:
+`LineReader("small", precision="int8")`. It gets 0.1 (small) to 0.3 (tiny) points fewer book lines fully right. Its text differs
+from FP32's on about 2 % (small) and 4.5 % (tiny) of lines. FP16 isn't recommended. It was slower than both in the
+[speed test](#speed).
 
 ## Results
 
@@ -71,6 +77,23 @@ python eval/evaluate.py --size small --set books      # or --size tiny, --set ki
 
 The script reads each line on its own, so its figures can differ from the table by up to 0.2 points. Its exact scores are in
 [TRAINING.md](TRAINING.md#scores-from-the-script).
+
+### Speed
+
+| model | Pixel 10 Pro | MacBook Air M2 |
+|---|---:|---:|
+| **small** | 33 ms | 17 ms |
+| **tiny** | 8.1 ms | 3.7 ms |
+
+Average time per line with the FP32 files, over 500 book and magazine lines. The test called ONNX Runtime 1.27.0 directly
+on 4 CPU cores, one line at a time. The time includes preparing the image and decoding the text. It doesn't include finding
+the lines on a page.
+
+- **INT8** ran at the same speed as FP32 on both devices.
+- **FP16** was slower on both. Small took 49 ms on the Pixel and 19 ms on the MacBook. The FP16 files ran with
+  some of ONNX Runtime's optimizations off, because small's doesn't load with all of them on.
+- **The Python package** took about 20 ms (small) and 5 ms (tiny) per line on the same MacBook, which was in use at the
+  time. That is with FP32 or INT8. FP16 was slightly slower.
 
 ## Limits
 

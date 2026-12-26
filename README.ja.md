@@ -10,10 +10,10 @@ honmono-ocrは、日本語の印刷文字を行単位で認識する軽量OCRモ
 
 **モデルは非営利目的に限り無料で利用できます**（CC BY-NC-SA 4.0）。コードはApache-2.0です。詳しくは[ライセンス](#ライセンス)をご覧ください。
 
-| モデル | ファイルサイズ（FP16） | 書籍データでの行正解率 | ダウンロード |
+| モデル | ファイルサイズ（FP32 / INT8） | 書籍データでの行正解率（FP32 / INT8） | ダウンロード |
 |---|---:|---:|---|
-| **small** | 8.0 MB | 87.3% | [honmono-ocr-small](https://huggingface.co/eridgd/honmono-ocr-small) |
-| **tiny** | 2.4 MB | 82.3% | [honmono-ocr-tiny](https://huggingface.co/eridgd/honmono-ocr-tiny) |
+| **small** | 15.9 MB / 4.2 MB | 87.3% / 87.2% | [honmono-ocr-small](https://huggingface.co/eridgd/honmono-ocr-small) |
+| **tiny** | 4.8 MB / 1.3 MB | 82.3% / 82.0% | [honmono-ocr-tiny](https://huggingface.co/eridgd/honmono-ocr-tiny) |
 
 行正解率は、1行のすべての文字を正しく認識できた行の割合です。
 
@@ -36,6 +36,8 @@ print(reader.read("examples/vertical.png"))       # 高尾もおじやと打連�
 `read`には、**1行分の文字画像**をファイルパス、PIL画像、またはOpenCV形式（BGR）の配列で渡します。縦長の画像は自動的に縦書きとして処理されます。文字数が少なく縦横比が1に近い縦書き画像では、`vertical=True`を指定してください。
 
 コマンドラインからも利用できます: `honmono-ocr examples/vertical.png --size tiny`
+
+各モデルには、FP32・INT8・FP16の3種類のファイルがあります。標準では、行正解率が最も高い**FP32**を使用します。**INT8**はファイルサイズが最も小さく、速度はFP32と同じです。ダウンロードサイズが重要になるスマートフォンアプリやWebアプリには、INT8をおすすめします: `LineReader("small", precision="int8")`。INT8では、書籍データでの行正解率がFP32より0.1ポイント（small）から0.3ポイント（tiny）低くなります。また、約2%（small）・約4.5%（tiny）の行で、認識結果がFP32と異なります。FP16はおすすめしません。[処理速度](#処理速度)の測定で、FP32・INT8のどちらよりも遅かったためです。
 
 ## 評価結果
 
@@ -63,6 +65,19 @@ python eval/evaluate.py --size small --set books      # --size tiny、--set kind
 ```
 
 スクリプトでは1行ずつ推論するため、評価結果は表の数値と最大0.2ポイント異なります。スクリプトでの正確な数値は[TRAINING.md](TRAINING.md#scores-from-the-script)（英語）にあります。
+
+### 処理速度
+
+| モデル | Pixel 10 Pro | MacBook Air（M2） |
+|---|---:|---:|
+| **small** | 33 ms | 17 ms |
+| **tiny** | 8.1 ms | 3.7 ms |
+
+FP32ファイルでの、1行あたりの平均処理時間です。書籍と雑誌の500行を使い、ONNX Runtime 1.27.0を直接呼び出して、CPU 4コアで1行ずつ処理しました。画像の前処理と文字列へのデコードにかかる時間を含みます。ページから行を検出する時間は含みません。
+
+- **INT8**の速度は、どちらの端末でもFP32と同じでした。
+- **FP16**は、どちらの端末でもFP32より低速でした。smallでは、Pixel 10 Proで49 ms、MacBook Airで19 msでした。なお、FP16はONNX Runtimeの最適化を一部無効にして測定しました。すべて有効にすると、smallのFP16ファイルを読み込めないためです。
+- **Pythonパッケージ**で同じ行を処理すると、同じMacBook Airで1行あたり約20 ms（small）、約5 ms（tiny）でした。FP32とINT8での値で、測定中はほかの作業にも使用していました。FP16はこれよりやや低速でした。
 
 ## 制限事項
 

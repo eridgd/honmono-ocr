@@ -1,10 +1,12 @@
+import inspect
+
 import cv2
 import numpy as np
 import pytest
 from PIL import Image
 
 from honmono_ocr import normalize
-from honmono_ocr.reader import decode, load_characters, load_image, orient, prepare
+from honmono_ocr.reader import LineReader, decode, load_characters, load_image, orient, prepare
 
 
 def test_dictionary_gives_7856_classes():
@@ -73,3 +75,25 @@ def test_transparent_images_are_put_on_white(tmp_path):
     for source in (image, tmp_path / "line.png"):
         pixels = load_image(source)
         assert pixels[0, 0].tolist() == [255, 255, 255] and pixels[5, 5].tolist() == [0, 0, 0]
+
+
+def test_fp32_is_the_default():
+    assert inspect.signature(LineReader).parameters["precision"].default == "fp32"
+
+
+def test_fp32_is_the_command_line_default(monkeypatch):
+    import honmono_ocr.__main__ as command_line
+
+    made = []
+
+    class Reader:
+        def __init__(self, size, precision):
+            made.append((size, precision))
+
+        def read(self, path, vertical=None):
+            return ""
+
+    monkeypatch.setattr(command_line, "LineReader", Reader)
+    monkeypatch.setattr("sys.argv", ["honmono-ocr", "line.png"])
+    command_line.main()
+    assert made == [("small", "fp32")]

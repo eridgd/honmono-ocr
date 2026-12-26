@@ -9,7 +9,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(prog="honmono-ocr", description="Read single lines of printed Japanese.")
     parser.add_argument("images", nargs="+", help="image files, one text line each")
     parser.add_argument("--size", choices=SIZES, default="small")
-    parser.add_argument("--precision", choices=PRECISIONS, default="fp16")
+    parser.add_argument("--precision", choices=PRECISIONS, default="fp32")
     parser.add_argument("--vertical", action="store_true", help="the text runs top to bottom")
     args = parser.parse_args()
     reader = LineReader(args.size, args.precision)

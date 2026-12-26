@@ -167,12 +167,15 @@ The [README](README.md#results) has the released models' scores for comparison. 
 ### Scores from the script
 
 `eval/evaluate.py` gives slightly different figures from the README's table. It reads each line on its own, while the published
-run read them in padded groups and squeezed very long lines. For the released models, lines fully right:
+run read them in padded groups and squeezed very long lines. It uses the FP32 file unless you pass `--precision`. For the
+released models, lines fully right:
 
 | | books, FP32 | books, FP16 | magazines, FP16 |
 |---|---:|---:|---:|
 | small | 87.31 % | 87.30 % | 25.04 % |
 | tiny | 82.12 % | 82.11 % | 22.64 % |
+
+The magazines have been scored this way with the FP16 files only. The INT8 files haven't been scored this way.
 
 ## License
 
