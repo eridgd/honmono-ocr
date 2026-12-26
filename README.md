@@ -9,6 +9,8 @@ English | [日本語](README.ja.md)
 Small Japanese OCR models that read lines of printed text, vertical or horizontal, on your own device. They are fine-tuned from
 [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)'s PP-OCRv6 small and tiny, mainly for books.
 
+The [blog post](https://erd.is/blog/japanese-book-ocr/) explains how they were trained and compares them with other Japanese OCR.
+
 **The models are free for non-commercial use** (CC BY-NC-SA 4.0). The code is Apache-2.0. See [License](#license).
 
 | model | file size, FP32 / INT8 | test-set book lines fully right, FP32 / INT8 | download |

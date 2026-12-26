@@ -8,6 +8,8 @@
 
 honmono-ocrは、日本語の印刷文字を行単位で認識する軽量OCRモデルです。縦書き・横書きの両方に対応し、ローカル環境で動作します。[PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)のPP-OCRv6 smallおよびtinyをベースに、主に書籍向けにファインチューニングしています。
 
+学習方法やほかの日本語OCRとの比較は、[ブログ記事（英語）](https://erd.is/blog/japanese-book-ocr/)で紹介しています。
+
 **モデルは非営利目的に限り無料で利用できます**（CC BY-NC-SA 4.0）。コードはApache-2.0です。詳しくは[ライセンス](#ライセンス)をご覧ください。
 
 | モデル | ファイルサイズ（FP32 / INT8） | 書籍データでの行正解率（FP32 / INT8） | ダウンロード |
